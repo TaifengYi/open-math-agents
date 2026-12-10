@@ -749,197 +749,197 @@ private theorem lcheck (p g : ℕ) (L : List ({q : ℕ // q.Prime} × ℕ))
   obtain ⟨z,_,rfl⟩ := List.mem_map.mp hq
   exact z.1.property
 
-private theorem P2 : Nat.Prime 2 := by decide +kernel
-private theorem P3 : Nat.Prime 3 := by decide +kernel
-private theorem P5 : Nat.Prime 5 := by decide +kernel
-private theorem P7 : Nat.Prime 7 := by decide +kernel
-private theorem P11 : Nat.Prime 11 := by decide +kernel
-private theorem P13 : Nat.Prime 13 := by decide +kernel
-private theorem P17 : Nat.Prime 17 := by decide +kernel
-private theorem P19 : Nat.Prime 19 := by decide +kernel
-private theorem P23 : Nat.Prime 23 := by decide +kernel
-private theorem P29 : Nat.Prime 29 := by decide +kernel
-private theorem P31 : Nat.Prime 31 := by decide +kernel
-private theorem P37 : Nat.Prime 37 := by decide +kernel
-private theorem P41 : Nat.Prime 41 := by decide +kernel
-private theorem P43 : Nat.Prime 43 := by decide +kernel
-private theorem P47 : Nat.Prime 47 := by decide +kernel
-private theorem P53 : Nat.Prime 53 := by decide +kernel
-private theorem P59 : Nat.Prime 59 := by decide +kernel
-private theorem P61 : Nat.Prime 61 := by decide +kernel
-private theorem P67 : Nat.Prime 67 := by decide +kernel
-private theorem P71 : Nat.Prime 71 := by decide +kernel
-private theorem P73 : Nat.Prime 73 := by decide +kernel
-private theorem P79 : Nat.Prime 79 := by decide +kernel
-private theorem P83 : Nat.Prime 83 := by decide +kernel
-private theorem P89 : Nat.Prime 89 := by decide +kernel
-private theorem P97 : Nat.Prime 97 := by decide +kernel
-private theorem P101 : Nat.Prime 101 := by decide +kernel
-private theorem P103 : Nat.Prime 103 := by decide +kernel
-private theorem P107 : Nat.Prime 107 := by decide +kernel
-private theorem P109 : Nat.Prime 109 := by decide +kernel
-private theorem P113 : Nat.Prime 113 := by decide +kernel
-private theorem P127 : Nat.Prime 127 := by decide +kernel
-private theorem P131 : Nat.Prime 131 := by decide +kernel
-private theorem P137 : Nat.Prime 137 := by decide +kernel
-private theorem P139 : Nat.Prime 139 := by decide +kernel
-private theorem P151 : Nat.Prime 151 := by decide +kernel
-private theorem P157 : Nat.Prime 157 := by decide +kernel
-private theorem P163 : Nat.Prime 163 := by decide +kernel
-private theorem P173 : Nat.Prime 173 := by decide +kernel
-private theorem P181 : Nat.Prime 181 := by decide +kernel
-private theorem P191 : Nat.Prime 191 := by decide +kernel
-private theorem P193 : Nat.Prime 193 := by decide +kernel
-private theorem P197 : Nat.Prime 197 := by decide +kernel
-private theorem P199 : Nat.Prime 199 := by decide +kernel
-private theorem P211 : Nat.Prime 211 := by decide +kernel
-private theorem P223 : Nat.Prime 223 := by decide +kernel
-private theorem P227 : Nat.Prime 227 := by decide +kernel
-private theorem P239 : Nat.Prime 239 := by decide +kernel
-private theorem P241 : Nat.Prime 241 := by decide +kernel
-private theorem P251 : Nat.Prime 251 := by decide +kernel
-private theorem P257 : Nat.Prime 257 := by decide +kernel
-private theorem P271 : Nat.Prime 271 := by decide +kernel
-private theorem P277 : Nat.Prime 277 := by decide +kernel
-private theorem P281 : Nat.Prime 281 := by decide +kernel
-private theorem P283 : Nat.Prime 283 := by decide +kernel
-private theorem P293 : Nat.Prime 293 := by decide +kernel
-private theorem P307 : Nat.Prime 307 := by decide +kernel
-private theorem P313 : Nat.Prime 313 := by decide +kernel
-private theorem P317 : Nat.Prime 317 := by decide +kernel
-private theorem P331 : Nat.Prime 331 := by decide +kernel
-private theorem P337 : Nat.Prime 337 := by decide +kernel
-private theorem P347 : Nat.Prime 347 := by decide +kernel
-private theorem P349 : Nat.Prime 349 := by decide +kernel
-private theorem P367 : Nat.Prime 367 := by decide +kernel
-private theorem P373 : Nat.Prime 373 := by decide +kernel
-private theorem P379 : Nat.Prime 379 := by decide +kernel
-private theorem P383 : Nat.Prime 383 := by decide +kernel
-private theorem P397 : Nat.Prime 397 := by decide +kernel
-private theorem P401 : Nat.Prime 401 := by decide +kernel
-private theorem P409 : Nat.Prime 409 := by decide +kernel
-private theorem P431 : Nat.Prime 431 := by decide +kernel
-private theorem P433 : Nat.Prime 433 := by decide +kernel
-private theorem P439 : Nat.Prime 439 := by decide +kernel
-private theorem P443 : Nat.Prime 443 := by decide +kernel
-private theorem P449 : Nat.Prime 449 := by decide +kernel
-private theorem P457 : Nat.Prime 457 := by decide +kernel
-private theorem P487 : Nat.Prime 487 := by decide +kernel
-private theorem P491 : Nat.Prime 491 := by decide +kernel
-private theorem P499 : Nat.Prime 499 := by decide +kernel
-private theorem P509 : Nat.Prime 509 := by decide +kernel
-private theorem P521 : Nat.Prime 521 := by decide +kernel
-private theorem P557 : Nat.Prime 557 := by decide +kernel
-private theorem P569 : Nat.Prime 569 := by decide +kernel
-private theorem P599 : Nat.Prime 599 := by decide +kernel
-private theorem P613 : Nat.Prime 613 := by decide +kernel
-private theorem P617 : Nat.Prime 617 := by decide +kernel
-private theorem P641 : Nat.Prime 641 := by decide +kernel
-private theorem P643 : Nat.Prime 643 := by decide +kernel
-private theorem P647 : Nat.Prime 647 := by decide +kernel
-private theorem P659 : Nat.Prime 659 := by decide +kernel
-private theorem P661 : Nat.Prime 661 := by decide +kernel
-private theorem P701 : Nat.Prime 701 := by decide +kernel
-private theorem P733 : Nat.Prime 733 := by decide +kernel
-private theorem P757 : Nat.Prime 757 := by decide +kernel
-private theorem P809 : Nat.Prime 809 := by decide +kernel
-private theorem P823 : Nat.Prime 823 := by decide +kernel
-private theorem P827 : Nat.Prime 827 := by decide +kernel
-private theorem P853 : Nat.Prime 853 := by decide +kernel
-private theorem P907 : Nat.Prime 907 := by decide +kernel
-private theorem P911 : Nat.Prime 911 := by decide +kernel
-private theorem P929 : Nat.Prime 929 := by decide +kernel
-private theorem P953 : Nat.Prime 953 := by decide +kernel
-private theorem P983 : Nat.Prime 983 := by decide +kernel
-private theorem P1009 : Nat.Prime 1009 := by decide +kernel
-private theorem P1013 : Nat.Prime 1013 := by decide +kernel
-private theorem P1031 : Nat.Prime 1031 := by decide +kernel
-private theorem P1091 : Nat.Prime 1091 := by decide +kernel
-private theorem P1097 : Nat.Prime 1097 := by decide +kernel
-private theorem P1153 : Nat.Prime 1153 := by decide +kernel
-private theorem P1181 : Nat.Prime 1181 := by decide +kernel
-private theorem P1201 : Nat.Prime 1201 := by decide +kernel
-private theorem P1217 : Nat.Prime 1217 := by decide +kernel
-private theorem P1229 : Nat.Prime 1229 := by decide +kernel
-private theorem P1231 : Nat.Prime 1231 := by decide +kernel
-private theorem P1283 : Nat.Prime 1283 := by decide +kernel
-private theorem P1291 : Nat.Prime 1291 := by decide +kernel
-private theorem P1307 : Nat.Prime 1307 := by decide +kernel
-private theorem P1321 : Nat.Prime 1321 := by decide +kernel
-private theorem P1459 : Nat.Prime 1459 := by decide +kernel
-private theorem P1471 : Nat.Prime 1471 := by decide +kernel
-private theorem P1483 : Nat.Prime 1483 := by decide +kernel
-private theorem P1511 : Nat.Prime 1511 := by decide +kernel
-private theorem P1601 : Nat.Prime 1601 := by decide +kernel
-private theorem P1609 : Nat.Prime 1609 := by decide +kernel
-private theorem P1667 : Nat.Prime 1667 := by decide +kernel
-private theorem P1699 : Nat.Prime 1699 := by decide +kernel
-private theorem P1907 : Nat.Prime 1907 := by decide +kernel
-private theorem P2003 : Nat.Prime 2003 := by decide +kernel
-private theorem P2053 : Nat.Prime 2053 := by decide +kernel
-private theorem P2063 : Nat.Prime 2063 := by decide +kernel
-private theorem P2099 : Nat.Prime 2099 := by decide +kernel
-private theorem P2129 : Nat.Prime 2129 := by decide +kernel
-private theorem P2281 : Nat.Prime 2281 := by decide +kernel
-private theorem P2357 : Nat.Prime 2357 := by decide +kernel
-private theorem P2707 : Nat.Prime 2707 := by decide +kernel
-private theorem P2801 : Nat.Prime 2801 := by decide +kernel
-private theorem P2927 : Nat.Prime 2927 := by decide +kernel
-private theorem P2971 : Nat.Prime 2971 := by decide +kernel
-private theorem P2999 : Nat.Prime 2999 := by decide +kernel
-private theorem P3089 : Nat.Prime 3089 := by decide +kernel
-private theorem P3203 : Nat.Prime 3203 := by decide +kernel
-private theorem P3301 : Nat.Prime 3301 := by decide +kernel
-private theorem P3373 : Nat.Prime 3373 := by decide +kernel
-private theorem P3389 : Nat.Prime 3389 := by decide +kernel
-private theorem P3391 : Nat.Prime 3391 := by decide +kernel
-private theorem P3461 : Nat.Prime 3461 := by decide +kernel
-private theorem P3623 : Nat.Prime 3623 := by decide +kernel
-private theorem P3853 : Nat.Prime 3853 := by decide +kernel
-private theorem P4397 : Nat.Prime 4397 := by decide +kernel
-private theorem P4447 : Nat.Prime 4447 := by decide +kernel
-private theorem P4457 : Nat.Prime 4457 := by decide +kernel
-private theorem P4517 : Nat.Prime 4517 := by decide +kernel
-private theorem P4733 : Nat.Prime 4733 := by decide +kernel
-private theorem P5113 : Nat.Prime 5113 := by decide +kernel
-private theorem P5237 : Nat.Prime 5237 := by decide +kernel
-private theorem P5281 : Nat.Prime 5281 := by decide +kernel
-private theorem P5419 : Nat.Prime 5419 := by decide +kernel
-private theorem P5527 : Nat.Prime 5527 := by decide +kernel
-private theorem P5591 : Nat.Prime 5591 := by decide +kernel
-private theorem P5689 : Nat.Prime 5689 := by decide +kernel
-private theorem P5791 : Nat.Prime 5791 := by decide +kernel
-private theorem P5851 : Nat.Prime 5851 := by decide +kernel
-private theorem P6091 : Nat.Prime 6091 := by decide +kernel
-private theorem P6299 : Nat.Prime 6299 := by decide +kernel
-private theorem P6521 : Nat.Prime 6521 := by decide +kernel
-private theorem P6703 : Nat.Prime 6703 := by decide +kernel
-private theorem P6719 : Nat.Prime 6719 := by decide +kernel
-private theorem P6947 : Nat.Prime 6947 := by decide +kernel
-private theorem P6983 : Nat.Prime 6983 := by decide +kernel
-private theorem P7129 : Nat.Prime 7129 := by decide +kernel
-private theorem P7549 : Nat.Prime 7549 := by decide +kernel
-private theorem P7589 : Nat.Prime 7589 := by decide +kernel
-private theorem P7669 : Nat.Prime 7669 := by decide +kernel
-private theorem P8209 : Nat.Prime 8209 := by decide +kernel
-private theorem P8329 : Nat.Prime 8329 := by decide +kernel
-private theorem P8353 : Nat.Prime 8353 := by decide +kernel
-private theorem P8849 : Nat.Prime 8849 := by decide +kernel
-private theorem P9013 : Nat.Prime 9013 := by decide +kernel
-private theorem P9109 : Nat.Prime 9109 := by decide +kernel
-private theorem P9157 : Nat.Prime 9157 := by decide +kernel
-private theorem P9209 : Nat.Prime 9209 := by decide +kernel
-private theorem P9257 : Nat.Prime 9257 := by decide +kernel
-private theorem P9391 : Nat.Prime 9391 := by decide +kernel
-private theorem P9871 : Nat.Prime 9871 := by decide +kernel
-private theorem P10133 : Nat.Prime 10133 := by decide +kernel
-private theorem P10597 : Nat.Prime 10597 := by decide +kernel
-private theorem P11299 : Nat.Prime 11299 := by decide +kernel
-private theorem P12263 : Nat.Prime 12263 := by decide +kernel
-private theorem P13159 : Nat.Prime 13159 := by decide +kernel
-private theorem P13711 : Nat.Prime 13711 := by decide +kernel
-private theorem P14653 : Nat.Prime 14653 := by decide +kernel
-private theorem P14891 : Nat.Prime 14891 := by decide +kernel
+private theorem P2 : Nat.Prime 2 := by norm_num1
+private theorem P3 : Nat.Prime 3 := by norm_num1
+private theorem P5 : Nat.Prime 5 := by norm_num1
+private theorem P7 : Nat.Prime 7 := by norm_num1
+private theorem P11 : Nat.Prime 11 := by norm_num1
+private theorem P13 : Nat.Prime 13 := by norm_num1
+private theorem P17 : Nat.Prime 17 := by norm_num1
+private theorem P19 : Nat.Prime 19 := by norm_num1
+private theorem P23 : Nat.Prime 23 := by norm_num1
+private theorem P29 : Nat.Prime 29 := by norm_num1
+private theorem P31 : Nat.Prime 31 := by norm_num1
+private theorem P37 : Nat.Prime 37 := by norm_num1
+private theorem P41 : Nat.Prime 41 := by norm_num1
+private theorem P43 : Nat.Prime 43 := by norm_num1
+private theorem P47 : Nat.Prime 47 := by norm_num1
+private theorem P53 : Nat.Prime 53 := by norm_num1
+private theorem P59 : Nat.Prime 59 := by norm_num1
+private theorem P61 : Nat.Prime 61 := by norm_num1
+private theorem P67 : Nat.Prime 67 := by norm_num1
+private theorem P71 : Nat.Prime 71 := by norm_num1
+private theorem P73 : Nat.Prime 73 := by norm_num1
+private theorem P79 : Nat.Prime 79 := by norm_num1
+private theorem P83 : Nat.Prime 83 := by norm_num1
+private theorem P89 : Nat.Prime 89 := by norm_num1
+private theorem P97 : Nat.Prime 97 := by norm_num1
+private theorem P101 : Nat.Prime 101 := by norm_num1
+private theorem P103 : Nat.Prime 103 := by norm_num1
+private theorem P107 : Nat.Prime 107 := by norm_num1
+private theorem P109 : Nat.Prime 109 := by norm_num1
+private theorem P113 : Nat.Prime 113 := by norm_num1
+private theorem P127 : Nat.Prime 127 := by norm_num1
+private theorem P131 : Nat.Prime 131 := by norm_num1
+private theorem P137 : Nat.Prime 137 := by norm_num1
+private theorem P139 : Nat.Prime 139 := by norm_num1
+private theorem P151 : Nat.Prime 151 := by norm_num1
+private theorem P157 : Nat.Prime 157 := by norm_num1
+private theorem P163 : Nat.Prime 163 := by norm_num1
+private theorem P173 : Nat.Prime 173 := by norm_num1
+private theorem P181 : Nat.Prime 181 := by norm_num1
+private theorem P191 : Nat.Prime 191 := by norm_num1
+private theorem P193 : Nat.Prime 193 := by norm_num1
+private theorem P197 : Nat.Prime 197 := by norm_num1
+private theorem P199 : Nat.Prime 199 := by norm_num1
+private theorem P211 : Nat.Prime 211 := by norm_num1
+private theorem P223 : Nat.Prime 223 := by norm_num1
+private theorem P227 : Nat.Prime 227 := by norm_num1
+private theorem P239 : Nat.Prime 239 := by norm_num1
+private theorem P241 : Nat.Prime 241 := by norm_num1
+private theorem P251 : Nat.Prime 251 := by norm_num1
+private theorem P257 : Nat.Prime 257 := by norm_num1
+private theorem P271 : Nat.Prime 271 := by norm_num1
+private theorem P277 : Nat.Prime 277 := by norm_num1
+private theorem P281 : Nat.Prime 281 := by norm_num1
+private theorem P283 : Nat.Prime 283 := by norm_num1
+private theorem P293 : Nat.Prime 293 := by norm_num1
+private theorem P307 : Nat.Prime 307 := by norm_num1
+private theorem P313 : Nat.Prime 313 := by norm_num1
+private theorem P317 : Nat.Prime 317 := by norm_num1
+private theorem P331 : Nat.Prime 331 := by norm_num1
+private theorem P337 : Nat.Prime 337 := by norm_num1
+private theorem P347 : Nat.Prime 347 := by norm_num1
+private theorem P349 : Nat.Prime 349 := by norm_num1
+private theorem P367 : Nat.Prime 367 := by norm_num1
+private theorem P373 : Nat.Prime 373 := by norm_num1
+private theorem P379 : Nat.Prime 379 := by norm_num1
+private theorem P383 : Nat.Prime 383 := by norm_num1
+private theorem P397 : Nat.Prime 397 := by norm_num1
+private theorem P401 : Nat.Prime 401 := by norm_num1
+private theorem P409 : Nat.Prime 409 := by norm_num1
+private theorem P431 : Nat.Prime 431 := by norm_num1
+private theorem P433 : Nat.Prime 433 := by norm_num1
+private theorem P439 : Nat.Prime 439 := by norm_num1
+private theorem P443 : Nat.Prime 443 := by norm_num1
+private theorem P449 : Nat.Prime 449 := by norm_num1
+private theorem P457 : Nat.Prime 457 := by norm_num1
+private theorem P487 : Nat.Prime 487 := by norm_num1
+private theorem P491 : Nat.Prime 491 := by norm_num1
+private theorem P499 : Nat.Prime 499 := by norm_num1
+private theorem P509 : Nat.Prime 509 := by norm_num1
+private theorem P521 : Nat.Prime 521 := by norm_num1
+private theorem P557 : Nat.Prime 557 := by norm_num1
+private theorem P569 : Nat.Prime 569 := by norm_num1
+private theorem P599 : Nat.Prime 599 := by norm_num1
+private theorem P613 : Nat.Prime 613 := by norm_num1
+private theorem P617 : Nat.Prime 617 := by norm_num1
+private theorem P641 : Nat.Prime 641 := by norm_num1
+private theorem P643 : Nat.Prime 643 := by norm_num1
+private theorem P647 : Nat.Prime 647 := by norm_num1
+private theorem P659 : Nat.Prime 659 := by norm_num1
+private theorem P661 : Nat.Prime 661 := by norm_num1
+private theorem P701 : Nat.Prime 701 := by norm_num1
+private theorem P733 : Nat.Prime 733 := by norm_num1
+private theorem P757 : Nat.Prime 757 := by norm_num1
+private theorem P809 : Nat.Prime 809 := by norm_num1
+private theorem P823 : Nat.Prime 823 := by norm_num1
+private theorem P827 : Nat.Prime 827 := by norm_num1
+private theorem P853 : Nat.Prime 853 := by norm_num1
+private theorem P907 : Nat.Prime 907 := by norm_num1
+private theorem P911 : Nat.Prime 911 := by norm_num1
+private theorem P929 : Nat.Prime 929 := by norm_num1
+private theorem P953 : Nat.Prime 953 := by norm_num1
+private theorem P983 : Nat.Prime 983 := by norm_num1
+private theorem P1009 : Nat.Prime 1009 := by norm_num1
+private theorem P1013 : Nat.Prime 1013 := by norm_num1
+private theorem P1031 : Nat.Prime 1031 := by norm_num1
+private theorem P1091 : Nat.Prime 1091 := by norm_num1
+private theorem P1097 : Nat.Prime 1097 := by norm_num1
+private theorem P1153 : Nat.Prime 1153 := by norm_num1
+private theorem P1181 : Nat.Prime 1181 := by norm_num1
+private theorem P1201 : Nat.Prime 1201 := by norm_num1
+private theorem P1217 : Nat.Prime 1217 := by norm_num1
+private theorem P1229 : Nat.Prime 1229 := by norm_num1
+private theorem P1231 : Nat.Prime 1231 := by norm_num1
+private theorem P1283 : Nat.Prime 1283 := by norm_num1
+private theorem P1291 : Nat.Prime 1291 := by norm_num1
+private theorem P1307 : Nat.Prime 1307 := by norm_num1
+private theorem P1321 : Nat.Prime 1321 := by norm_num1
+private theorem P1459 : Nat.Prime 1459 := by norm_num1
+private theorem P1471 : Nat.Prime 1471 := by norm_num1
+private theorem P1483 : Nat.Prime 1483 := by norm_num1
+private theorem P1511 : Nat.Prime 1511 := by norm_num1
+private theorem P1601 : Nat.Prime 1601 := by norm_num1
+private theorem P1609 : Nat.Prime 1609 := by norm_num1
+private theorem P1667 : Nat.Prime 1667 := by norm_num1
+private theorem P1699 : Nat.Prime 1699 := by norm_num1
+private theorem P1907 : Nat.Prime 1907 := by norm_num1
+private theorem P2003 : Nat.Prime 2003 := by norm_num1
+private theorem P2053 : Nat.Prime 2053 := by norm_num1
+private theorem P2063 : Nat.Prime 2063 := by norm_num1
+private theorem P2099 : Nat.Prime 2099 := by norm_num1
+private theorem P2129 : Nat.Prime 2129 := by norm_num1
+private theorem P2281 : Nat.Prime 2281 := by norm_num1
+private theorem P2357 : Nat.Prime 2357 := by norm_num1
+private theorem P2707 : Nat.Prime 2707 := by norm_num1
+private theorem P2801 : Nat.Prime 2801 := by norm_num1
+private theorem P2927 : Nat.Prime 2927 := by norm_num1
+private theorem P2971 : Nat.Prime 2971 := by norm_num1
+private theorem P2999 : Nat.Prime 2999 := by norm_num1
+private theorem P3089 : Nat.Prime 3089 := by norm_num1
+private theorem P3203 : Nat.Prime 3203 := by norm_num1
+private theorem P3301 : Nat.Prime 3301 := by norm_num1
+private theorem P3373 : Nat.Prime 3373 := by norm_num1
+private theorem P3389 : Nat.Prime 3389 := by norm_num1
+private theorem P3391 : Nat.Prime 3391 := by norm_num1
+private theorem P3461 : Nat.Prime 3461 := by norm_num1
+private theorem P3623 : Nat.Prime 3623 := by norm_num1
+private theorem P3853 : Nat.Prime 3853 := by norm_num1
+private theorem P4397 : Nat.Prime 4397 := by norm_num1
+private theorem P4447 : Nat.Prime 4447 := by norm_num1
+private theorem P4457 : Nat.Prime 4457 := by norm_num1
+private theorem P4517 : Nat.Prime 4517 := by norm_num1
+private theorem P4733 : Nat.Prime 4733 := by norm_num1
+private theorem P5113 : Nat.Prime 5113 := by norm_num1
+private theorem P5237 : Nat.Prime 5237 := by norm_num1
+private theorem P5281 : Nat.Prime 5281 := by norm_num1
+private theorem P5419 : Nat.Prime 5419 := by norm_num1
+private theorem P5527 : Nat.Prime 5527 := by norm_num1
+private theorem P5591 : Nat.Prime 5591 := by norm_num1
+private theorem P5689 : Nat.Prime 5689 := by norm_num1
+private theorem P5791 : Nat.Prime 5791 := by norm_num1
+private theorem P5851 : Nat.Prime 5851 := by norm_num1
+private theorem P6091 : Nat.Prime 6091 := by norm_num1
+private theorem P6299 : Nat.Prime 6299 := by norm_num1
+private theorem P6521 : Nat.Prime 6521 := by norm_num1
+private theorem P6703 : Nat.Prime 6703 := by norm_num1
+private theorem P6719 : Nat.Prime 6719 := by norm_num1
+private theorem P6947 : Nat.Prime 6947 := by norm_num1
+private theorem P6983 : Nat.Prime 6983 := by norm_num1
+private theorem P7129 : Nat.Prime 7129 := by norm_num1
+private theorem P7549 : Nat.Prime 7549 := by norm_num1
+private theorem P7589 : Nat.Prime 7589 := by norm_num1
+private theorem P7669 : Nat.Prime 7669 := by norm_num1
+private theorem P8209 : Nat.Prime 8209 := by norm_num1
+private theorem P8329 : Nat.Prime 8329 := by norm_num1
+private theorem P8353 : Nat.Prime 8353 := by norm_num1
+private theorem P8849 : Nat.Prime 8849 := by norm_num1
+private theorem P9013 : Nat.Prime 9013 := by norm_num1
+private theorem P9109 : Nat.Prime 9109 := by norm_num1
+private theorem P9157 : Nat.Prime 9157 := by norm_num1
+private theorem P9209 : Nat.Prime 9209 := by norm_num1
+private theorem P9257 : Nat.Prime 9257 := by norm_num1
+private theorem P9391 : Nat.Prime 9391 := by norm_num1
+private theorem P9871 : Nat.Prime 9871 := by norm_num1
+private theorem P10133 : Nat.Prime 10133 := by norm_num1
+private theorem P10597 : Nat.Prime 10597 := by norm_num1
+private theorem P11299 : Nat.Prime 11299 := by norm_num1
+private theorem P12263 : Nat.Prime 12263 := by norm_num1
+private theorem P13159 : Nat.Prime 13159 := by norm_num1
+private theorem P13711 : Nat.Prime 13711 := by norm_num1
+private theorem P14653 : Nat.Prime 14653 := by norm_num1
+private theorem P14891 : Nat.Prime 14891 := by norm_num1
 private theorem P15217 : Nat.Prime 15217 := lcheck _ 10 [lc P2 4,lc P3 1,lc P317 1] (by decide +kernel) (by decide)
 private theorem P15733 : Nat.Prime 15733 := lcheck _ 6 [lc P2 2,lc P3 2,lc P19 1,lc P23 1] (by decide +kernel) (by decide)
 private theorem P16349 : Nat.Prime 16349 := lcheck _ 2 [lc P2 2,lc P61 1,lc P67 1] (by decide +kernel) (by decide)
@@ -1956,103 +1956,103 @@ open FinitePrimeCertificates
 theorem OMA.solution : OMA.R_oeis_a283450_R1.H1 := by
   intro n hlo hhi
   interval_cases n
-  · exact ⟨2, by decide, p283_1⟩
-  · exact ⟨2, by decide, p283_2⟩
-  · exact ⟨3, by decide, p283_3⟩
-  · exact ⟨2, by decide, p283_4⟩
-  · exact ⟨19, by decide, p283_5⟩
-  · exact ⟨2, by decide, p283_6⟩
-  · exact ⟨5, by decide, p283_7⟩
-  · exact ⟨17, by decide, p283_8⟩
-  · exact ⟨13, by decide, p283_9⟩
-  · exact ⟨7, by decide, p283_10⟩
-  · exact ⟨1129, by decide, p283_11⟩
-  · exact ⟨59, by decide, p283_12⟩
-  · exact ⟨47, by decide, p283_13⟩
-  · exact ⟨7, by decide, p283_14⟩
-  · exact ⟨19, by decide, p283_15⟩
-  · exact ⟨7, by decide, p283_16⟩
-  · exact ⟨31, by decide, p283_17⟩
-  · exact ⟨79, by decide, p283_18⟩
-  · exact ⟨11, by decide, p283_19⟩
-  · exact ⟨37, by decide, p283_20⟩
-  · exact ⟨199, by decide, p283_21⟩
-  · exact ⟨5, by decide, p283_22⟩
-  · exact ⟨907, by decide, p283_23⟩
-  · exact ⟨43, by decide, p283_24⟩
-  · exact ⟨5, by decide, p283_25⟩
-  · exact ⟨43, by decide, p283_26⟩
-  · exact ⟨3, by decide, p283_27⟩
-  · exact ⟨13, by decide, p283_28⟩
-  · exact ⟨919, by decide, p283_29⟩
-  · exact ⟨2, by decide, p283_30⟩
-  · exact ⟨13, by decide, p283_31⟩
-  · exact ⟨2, by decide, p283_32⟩
-  · exact ⟨263, by decide, p283_33⟩
-  · exact ⟨127, by decide, p283_34⟩
-  · exact ⟨241, by decide, p283_35⟩
-  · exact ⟨3, by decide, p283_36⟩
-  · exact ⟨131, by decide, p283_37⟩
-  · exact ⟨71, by decide, p283_38⟩
-  · exact ⟨11, by decide, p283_39⟩
-  · exact ⟨421, by decide, p283_40⟩
-  · exact ⟨223, by decide, p283_41⟩
-  · exact ⟨2, by decide, p283_42⟩
-  · exact ⟨31, by decide, p283_43⟩
-  · exact ⟨3, by decide, p283_44⟩
-  · exact ⟨7, by decide, p283_45⟩
-  · exact ⟨89, by decide, p283_46⟩
-  · exact ⟨3673, by decide, p283_47⟩
-  · exact ⟨61, by decide, p283_48⟩
-  · exact ⟨293, by decide, p283_49⟩
-  · exact ⟨5, by decide, p283_50⟩
-  · exact ⟨131, by decide, p283_51⟩
-  · exact ⟨919, by decide, p283_52⟩
-  · exact ⟨3, by decide, p283_53⟩
-  · exact ⟨3, by decide, p283_54⟩
-  · exact ⟨349, by decide, p283_55⟩
-  · exact ⟨457, by decide, p283_56⟩
-  · exact ⟨1091, by decide, p283_57⟩
-  · exact ⟨461, by decide, p283_58⟩
-  · exact ⟨67, by decide, p283_59⟩
-  · exact ⟨7, by decide, p283_60⟩
-  · exact ⟨331, by decide, p283_61⟩
-  · exact ⟨7177, by decide, p283_62⟩
-  · exact ⟨571, by decide, p283_63⟩
-  · exact ⟨43, by decide, p283_64⟩
-  · exact ⟨1621, by decide, p283_65⟩
-  · exact ⟨109, by decide, p283_66⟩
-  · exact ⟨2521, by decide, p283_67⟩
-  · exact ⟨3, by decide, p283_68⟩
-  · exact ⟨1061, by decide, p283_69⟩
-  · exact ⟨5, by decide, p283_70⟩
-  · exact ⟨967, by decide, p283_71⟩
-  · exact ⟨1093, by decide, p283_72⟩
-  · exact ⟨1423, by decide, p283_73⟩
-  · exact ⟨191, by decide, p283_74⟩
-  · exact ⟨71, by decide, p283_75⟩
-  · exact ⟨67, by decide, p283_76⟩
-  · exact ⟨4159, by decide, p283_77⟩
-  · exact ⟨1289, by decide, p283_78⟩
-  · exact ⟨89, by decide, p283_79⟩
-  · exact ⟨193, by decide, p283_80⟩
-  · exact ⟨4813, by decide, p283_81⟩
-  · exact ⟨499, by decide, p283_82⟩
-  · exact ⟨5167, by decide, p283_83⟩
-  · exact ⟨163, by decide, p283_84⟩
-  · exact ⟨2243, by decide, p283_85⟩
-  · exact ⟨449, by decide, p283_86⟩
-  · exact ⟨1231, by decide, p283_87⟩
-  · exact ⟨577, by decide, p283_88⟩
-  · exact ⟨2671, by decide, p283_89⟩
-  · exact ⟨263, by decide, p283_90⟩
-  · exact ⟨137, by decide, p283_91⟩
-  · exact ⟨2707, by decide, p283_92⟩
-  · exact ⟨1303, by decide, p283_93⟩
-  · exact ⟨1291, by decide, p283_94⟩
-  · exact ⟨1321, by decide, p283_95⟩
-  · exact ⟨683, by decide, p283_96⟩
-  · exact ⟨3347, by decide, p283_97⟩
-  · exact ⟨4999, by decide, p283_98⟩
-  · exact ⟨5, by decide, p283_99⟩
-  · exact ⟨397, by decide, p283_100⟩
+  · exact ⟨2, by norm_num1, p283_1⟩
+  · exact ⟨2, by norm_num1, p283_2⟩
+  · exact ⟨3, by norm_num1, p283_3⟩
+  · exact ⟨2, by norm_num1, p283_4⟩
+  · exact ⟨19, by norm_num1, p283_5⟩
+  · exact ⟨2, by norm_num1, p283_6⟩
+  · exact ⟨5, by norm_num1, p283_7⟩
+  · exact ⟨17, by norm_num1, p283_8⟩
+  · exact ⟨13, by norm_num1, p283_9⟩
+  · exact ⟨7, by norm_num1, p283_10⟩
+  · exact ⟨1129, by norm_num1, p283_11⟩
+  · exact ⟨59, by norm_num1, p283_12⟩
+  · exact ⟨47, by norm_num1, p283_13⟩
+  · exact ⟨7, by norm_num1, p283_14⟩
+  · exact ⟨19, by norm_num1, p283_15⟩
+  · exact ⟨7, by norm_num1, p283_16⟩
+  · exact ⟨31, by norm_num1, p283_17⟩
+  · exact ⟨79, by norm_num1, p283_18⟩
+  · exact ⟨11, by norm_num1, p283_19⟩
+  · exact ⟨37, by norm_num1, p283_20⟩
+  · exact ⟨199, by norm_num1, p283_21⟩
+  · exact ⟨5, by norm_num1, p283_22⟩
+  · exact ⟨907, by norm_num1, p283_23⟩
+  · exact ⟨43, by norm_num1, p283_24⟩
+  · exact ⟨5, by norm_num1, p283_25⟩
+  · exact ⟨43, by norm_num1, p283_26⟩
+  · exact ⟨3, by norm_num1, p283_27⟩
+  · exact ⟨13, by norm_num1, p283_28⟩
+  · exact ⟨919, by norm_num1, p283_29⟩
+  · exact ⟨2, by norm_num1, p283_30⟩
+  · exact ⟨13, by norm_num1, p283_31⟩
+  · exact ⟨2, by norm_num1, p283_32⟩
+  · exact ⟨263, by norm_num1, p283_33⟩
+  · exact ⟨127, by norm_num1, p283_34⟩
+  · exact ⟨241, by norm_num1, p283_35⟩
+  · exact ⟨3, by norm_num1, p283_36⟩
+  · exact ⟨131, by norm_num1, p283_37⟩
+  · exact ⟨71, by norm_num1, p283_38⟩
+  · exact ⟨11, by norm_num1, p283_39⟩
+  · exact ⟨421, by norm_num1, p283_40⟩
+  · exact ⟨223, by norm_num1, p283_41⟩
+  · exact ⟨2, by norm_num1, p283_42⟩
+  · exact ⟨31, by norm_num1, p283_43⟩
+  · exact ⟨3, by norm_num1, p283_44⟩
+  · exact ⟨7, by norm_num1, p283_45⟩
+  · exact ⟨89, by norm_num1, p283_46⟩
+  · exact ⟨3673, by norm_num1, p283_47⟩
+  · exact ⟨61, by norm_num1, p283_48⟩
+  · exact ⟨293, by norm_num1, p283_49⟩
+  · exact ⟨5, by norm_num1, p283_50⟩
+  · exact ⟨131, by norm_num1, p283_51⟩
+  · exact ⟨919, by norm_num1, p283_52⟩
+  · exact ⟨3, by norm_num1, p283_53⟩
+  · exact ⟨3, by norm_num1, p283_54⟩
+  · exact ⟨349, by norm_num1, p283_55⟩
+  · exact ⟨457, by norm_num1, p283_56⟩
+  · exact ⟨1091, by norm_num1, p283_57⟩
+  · exact ⟨461, by norm_num1, p283_58⟩
+  · exact ⟨67, by norm_num1, p283_59⟩
+  · exact ⟨7, by norm_num1, p283_60⟩
+  · exact ⟨331, by norm_num1, p283_61⟩
+  · exact ⟨7177, by norm_num1, p283_62⟩
+  · exact ⟨571, by norm_num1, p283_63⟩
+  · exact ⟨43, by norm_num1, p283_64⟩
+  · exact ⟨1621, by norm_num1, p283_65⟩
+  · exact ⟨109, by norm_num1, p283_66⟩
+  · exact ⟨2521, by norm_num1, p283_67⟩
+  · exact ⟨3, by norm_num1, p283_68⟩
+  · exact ⟨1061, by norm_num1, p283_69⟩
+  · exact ⟨5, by norm_num1, p283_70⟩
+  · exact ⟨967, by norm_num1, p283_71⟩
+  · exact ⟨1093, by norm_num1, p283_72⟩
+  · exact ⟨1423, by norm_num1, p283_73⟩
+  · exact ⟨191, by norm_num1, p283_74⟩
+  · exact ⟨71, by norm_num1, p283_75⟩
+  · exact ⟨67, by norm_num1, p283_76⟩
+  · exact ⟨4159, by norm_num1, p283_77⟩
+  · exact ⟨1289, by norm_num1, p283_78⟩
+  · exact ⟨89, by norm_num1, p283_79⟩
+  · exact ⟨193, by norm_num1, p283_80⟩
+  · exact ⟨4813, by norm_num1, p283_81⟩
+  · exact ⟨499, by norm_num1, p283_82⟩
+  · exact ⟨5167, by norm_num1, p283_83⟩
+  · exact ⟨163, by norm_num1, p283_84⟩
+  · exact ⟨2243, by norm_num1, p283_85⟩
+  · exact ⟨449, by norm_num1, p283_86⟩
+  · exact ⟨1231, by norm_num1, p283_87⟩
+  · exact ⟨577, by norm_num1, p283_88⟩
+  · exact ⟨2671, by norm_num1, p283_89⟩
+  · exact ⟨263, by norm_num1, p283_90⟩
+  · exact ⟨137, by norm_num1, p283_91⟩
+  · exact ⟨2707, by norm_num1, p283_92⟩
+  · exact ⟨1303, by norm_num1, p283_93⟩
+  · exact ⟨1291, by norm_num1, p283_94⟩
+  · exact ⟨1321, by norm_num1, p283_95⟩
+  · exact ⟨683, by norm_num1, p283_96⟩
+  · exact ⟨3347, by norm_num1, p283_97⟩
+  · exact ⟨4999, by norm_num1, p283_98⟩
+  · exact ⟨5, by norm_num1, p283_99⟩
+  · exact ⟨397, by norm_num1, p283_100⟩
